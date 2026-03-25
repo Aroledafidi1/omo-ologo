@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>omo ologo & his honey voices band</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{background:#050505;color:#fff}
+
+nav{
+display:flex;justify-content:space-between;align-items:center;
+padding:20px 50px;background:rgba(0,0,0,0.6);backdrop-filter:blur(10px);
+position:sticky;top:0;z-index:1000
+}
+nav a{color:#fff;margin-left:20px;text-decoration:none;transition:.3s}
+nav a:hover{color:#ff2e9f}
+
+.hero{
+height:100vh;
+display:flex;flex-direction:column;justify-content:center;align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.8)),url('IMG-20260325-WA0070.jpg');
+background-size:cover;background-position:center;
+}
+.hero h1{font-size:65px;animation:fadeDown 1s ease;letter-spacing:2px}
+.hero p{margin:20px 0;color:#ddd;font-size:18px;animation:fadeUp 1.5s}
+.hero button{
+padding:15px 35px;border:none;
+background:linear-gradient(45deg,#ff2e9f,#ff6ec7);
+color:#fff;cursor:pointer;border-radius:40px;font-size:16px;
+box-shadow:0 0 20px rgba(255,46,159,0.6);
+animation:fadeUp 2s;transition:.3s
+}
+.hero button:hover{
+transform:scale(1.1);
+box-shadow:0 0 30px rgba(255,46,159,1);
+}
+
+section{padding:90px 50px}
+
+h2{margin-bottom:20px;text-align:center;font-size:32px}
+
+#about p{max-width:700px;margin:auto;color:#bbb;text-align:center}
+
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{
+background:#111;padding:35px;border-radius:20px;text-align:center;
+transition:0.4s;border:1px solid #222
+}
+.card:hover{
+transform:translateY(-12px) scale(1.03);
+background:linear-gradient(145deg,#111,#1a1a1a);
+box-shadow:0 10px 30px rgba(255,46,159,0.3)
+}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px}
+.gallery div{
+height:200px;background:#222;border-radius:12px;
+transition:.3s
+}
+.gallery div:hover{
+transform:scale(1.05);
+background:#333
+}
+.gallery div img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.gallery div{
+  overflow: hidden;
+}
+.gallery div img{
+  transition: 0.4s;
+}
+
+.gallery div:hover img{
+  transform: scale(1.1);
+}
+form{display:flex;flex-direction:column;gap:15px;max-width:500px;margin:auto}
+input,textarea{
+padding:14px;border:none;border-radius:12px;background:#111;color:#fff
+}
+input:focus,textarea:focus{outline:1px solid #ff2e9f}
+
+button.submit{
+background:linear-gradient(45deg,#25D366,#128C7E);
+border:none;padding:15px;border-radius:40px;color:#fff;font-weight:bold;
+box-shadow:0 0 15px rgba(37,211,102,0.6);
+transition:.3s
+}
+button.submit:hover{
+transform:scale(1.05);
+box-shadow:0 0 25px rgba(37,211,102,1)
+}
+
+footer{text-align:center;padding:20px;border-top:1px solid #222;color:#888}
+
+@keyframes fadeDown{
+from{opacity:0;transform:translateY(-40px)}
+to{opacity:1;transform:translateY(0)}
+}
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(40px)}
+to{opacity:1;transform:translateY(0)}
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(37,211,102,0.7); }
+  70% { box-shadow: 0 0 0 15px rgba(37,211,102,0); }
+  100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
+}
+
+.whatsapp-float{
+  animation: pulse 2s infinite;
+}
+/* Floating WhatsApp Button */
+.whatsapp-float{
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: linear-gradient(45deg,#25D366,#128C7E);
+  color: #fff;
+  border-radius: 50px;
+  padding: 14px 18px;
+  font-size: 14px;
+  box-shadow: 0 0 15px rgba(37,211,102,0.7);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 1000;
+  transition: 0.3s;
+}
+
+.whatsapp-float:hover{
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(37,211,102,1);
+}
+/* Online indicator dot */
+.online-dot{
+  width:10px;
+  height:10px;
+  background:#00ff88;
+  border-radius:50%;
+  display:inline-block;
+  animation:blink 1s infinite;
+}
+
+/* Blinking effect */
+@keyframes blink{
+  0%{opacity:1;}
+  50%{opacity:0.3;}
+  100%{opacity:1;}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<img src="images/logo.png" alt="Band Logo" style="height:100px; width: 200px;" >
+<div>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Book</a>
+</div>
+</nav>
+
+<section class="hero">
+<h1>Live Band Experience</h1>
+<p>Perfect for Weddings, Parties & Corporate Events</p>
+<button onclick="scrollToBooking()">Book Now</button>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>We are a professional live band delivering unforgettable performances for all kinds of events.</p>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="services">
+<div class="card">Weddings</div>
+<div class="card">Birthdays</div>
+<div class="card">Burial ceremony</div>
+<div class="card">House warming</div>
+<div class="card">Church anniversary</div>
+<div class="card">Naming ceremony</div>
+<div class="card">Jingles</div>
+<div class="card">Corporate Events</div>
+</div>
+</section>
+
+<section>
+<h2>Gallery</h2>
+<div class="gallery">
+<div><img src="IMG-20260325-WA0066.jpg"></div>
+<div><img src="IMG-20260325-WA0068.jpg"></div>
+<div><img src="IMG-20260325-WA0070.jpg"></div>
+<div><img src="IMG-20260325-WA0071.jpg"></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Book the Band</h2>
+<form onsubmit="sendToWhatsApp(event)">
+<input type="text" id="name" placeholder="Name" required>
+<input type="email" id="email" placeholder="Email" required>
+<input type="tel" id="phone" placeholder="Phone">
+<textarea id="message" placeholder="Event Details"></textarea>
+<button class="submit">Send via WhatsApp</button>
+</form>
+</section>
+
+<footer>
+© 2026 Omo ologo & his honey voices band
+</footer>
+
+<script>
+function scrollToBooking(){
+document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+}
+
+function sendToWhatsApp(e){
+e.preventDefault();
+
+let name = document.getElementById('name').value;
+let email = document.getElementById('email').value;
+let phone = document.getElementById('phone').value;
+let message = document.getElementById('message').value;
+
+let text = `Hello, I want to book your band.%0AName: ${name}%0AEmail: ${email}%0APhone: ${phone}%0ADetails: ${message}`;
+
+let number = "2349019557346"; 
+
+window.open(`https://wa.me/${number}?text=${text}`, '_blank');
+}
+</script>
+<a href="https://wa.me/2349019557346?text=Hello%20I%20want%20to%20book%20your%20band"
+   target="_blank"
+   class="whatsapp-float">
+   
+   <span class="online-dot"></span> Online Now
+   💬 Chat Us
+</a>
+
+</body>
+</html>
